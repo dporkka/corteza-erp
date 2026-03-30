@@ -28,7 +28,7 @@
   },
   "resolutions": {
     "cross-spawn": "^7.0.6",
-    "postcss": "^8.5.3"
+    "postcss": "^8.5.8"
   },
   "dependencies": {
     "@cortezaproject/corteza-js": "^2024.9.5",
@@ -42,7 +42,7 @@
     "mxgraph": "^4.2.0",
     "portal-vue": "^2.1.7",
     "v-jsoneditor": "^1.4.2",
-    "vue": "2.7.16",
+    "vue": "3.0.0",
     "vue-native-websocket": "^2.0.15",
     "vue-router": "3.1.5",
     "vuedraggable": "^2.23.0",
